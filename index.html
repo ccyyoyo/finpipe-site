@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>finpipe：個人財務管線</title>
+<style>
+  body { font-family: system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; max-width: 720px; margin: 48px auto; padding: 0 20px; color: #14222a; background: #f6f8f9; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; }
+  p.lead { color: #566975; margin-top: 0; }
+  a { color: #0b6e8a; }
+  footer { margin-top: 48px; font-size: 13px; color: #566975; border-top: 1px solid #d3dee3; padding-top: 16px; }
+</style>
+</head>
+<body>
+<h1>finpipe：個人財務管線</h1>
+<p class="lead">A personal, single-user tool that turns bank and card notification emails into a private, offline financial report.</p>
+
+<h2>這是什麼</h2>
+<p>finpipe 是一個只供擁有者本人使用的個人工具，不是對外提供的服務，也沒有任何其他使用者。它在擁有者自己的電腦上執行，讀取擁有者自己 Gmail 信箱裡銀行與信用卡寄來的帳單與通知信，整理成逐筆交易，並在同一台電腦上產生一份離線的財務報告。</p>
+
+<h2>What it does</h2>
+<p>finpipe runs only on its owner's own computer. It reads bank statements and card notification emails from the owner's own Gmail mailbox, parses them into transactions, and renders an offline report on the same machine. After an email has been processed, the tool may move routine notification and receipt emails to the Gmail trash. It never sends email and never permanently deletes anything.</p>
+
+<h2>資料如何處理</h2>
+<p>所有資料只存在擁有者的電腦上，不會上傳到任何伺服器，也不會提供給任何第三方。詳細說明請見<a href="privacy.html">隱私權政策</a>。</p>
+
+<h2>Google 帳戶權限</h2>
+<p>本工具向 Google 申請的權限只有 Gmail 的 <code>gmail.modify</code>：用來讀取信件，以及把處理完的通知信移到垃圾桶。本工具不寄信、不永久刪除信件、不變更任何帳戶設定。</p>
+
+<footer>
+  <a href="privacy.html">隱私權政策 Privacy Policy</a>
+</footer>
+</body>
+</html>
